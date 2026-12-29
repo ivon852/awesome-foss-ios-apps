@@ -61,6 +61,7 @@ Awesome FOSS iOS Apps list (Chinese)
 
 | 名稱 | 簡介 |
 | --- | --- |
+| [Alook](https://alook.ai) | Alook (alook.ai)：Apache-2.0 開源多人 AI 團隊與客戶即時通訊 APP（無席位費，支援 iOS 遠端協作本機 Claude Code/Codex/OpenCode Agent；[GitHub](https://github.com/alookai/alook)）。 |
 | [Element X](https://apps.apple.com/tw/app/id1631335820) | Elements公司經營的，支援Matrix協定的點對點加密聊天APP，提供視訊通話，類似Discord。 |
 | [FluffyChat](https://apps.apple.com/tw/app/id1551469600)  | 非營利組織開發的，支援Matrix協定的點對點加密聊天APP。 |
 | [Mumble-iOS](https://apps.apple.com/tw/app/id443472808) | 遊戲語音群聊軟體。|
