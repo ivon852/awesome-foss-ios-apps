@@ -112,6 +112,7 @@ Awesome FOSS iOS Apps list (Chinese)
 | [OpenFind](https://apps.apple.com/tw/app/id6443969902)  | 搜尋圖片中的文字。 |
 | [Clip](https://github.com/rileytestut/Clip) | 剪貼簿歷史管理工具。 |
 | [Foqos](https://apps.apple.com/tw/app/id6736793117) | 封鎖APP或網站，保存專注。需要掃QR Code或者NFC tag才能解鎖APP。 |
+| [EasySeal（印章製作）](https://apps.apple.com/tw/app/id1539241240) | 100% 離線本機執行的開源電子印章製作與 PDF 蓋章／騎縫章 App（GPL-3.0，[原始碼](https://github.com/youyinian288/EasySeal-ios-opensource)），支援台灣公司大小章、統一發票章、香港原子印與實體紅章拍照去背，適用 iPhone、iPad 與 Mac。 |
 
 
 ## 多媒體
